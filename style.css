@@ -362,18 +362,27 @@ html, body {
     display: block;
 }
 
+.media-block iframe,
 .media-block video {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-.media-block iframe {
     width: 100%;
     aspect-ratio: 16 / 9;
     border: none;
     display: block;
     border-radius: 6px;
+}
+
+.media-block video {
+    height: auto;
+    object-fit: contain;
+    background: #000;
+}
+
+.media-block video.vertical {
+    aspect-ratio: 9 / 16;
+    width: auto;
+    height: min(85vh, 640px);
+    max-width: 100%;
+    margin: 0 auto;
 }
 
 .media-title {
